@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/styles.css">
+<title>Digital Academy | Catálogo</title>
+<meta name="description" content="Catálogo de cursos de formación tecnológica del Equipo 06 de 2.º DAW.">
+</head>
+
+<body>
+<div class="masthead"><header>
+<a class="brand" href="#inicio">Digital<span> Academy</span></a>
+<nav aria-label="Navegación principal"><a href="#catalogo">Catálogo</a><a href="#preguntas">Preguntas</a><a class="nav-button" href="#registro">Registrar curso</a></nav>
+</header></div>
+<main>
+<section class="hero" id="inicio" aria-labelledby="titulo-portada"><h1 id="titulo-portada">El conocimiento, ordenado por categorías</h1><p>Aprende programación, diseño y seguridad informática con el catálogo de Digital Academy.</p></section>
+<div class="topics" aria-label="Accesos rápidos al catálogo" id="topics"></div>
+<div class="catalog">
+<section class="wrap" id="catalogo">
+<h2>Catálogo de cursos</h2>
+<label for="search">Buscar por nombre</label>
+<input id="search" type="search" placeholder="Ej. Python">
+<p id="summary" role="status"></p>
+<div class="grid" id="courses"></div>
+</section>
+</div><section class="registration" id="registro"><div class="wrap">
+<div><h2>Registrar un curso</h2><p>Completa los tres campos para revisar los datos de tu curso.</p></div>
+<form id="course-form">
+<div><label for="name">Nombre</label><input id="name" name="name" required></div>
+<div><label for="description">Descripción</label><textarea id="description" name="description" rows="3" required></textarea></div>
+<div><label for="price">Precio (€)</label><input id="price" name="price" type="number" min="0" step="0.01" required></div>
+<button type="submit">Enviar curso</button>
+<div class="confirmation" id="confirmation" role="status"></div>
+</form>
+</div></section>
+<section class="faq" id="preguntas"><div class="wrap">
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué cursos hay disponibles?</summary><p>El catálogo incluye seis cursos de programación, diseño web, ciberseguridad, computación en la nube y bases de datos.</p></details>
+<details><summary>¿Cómo busco un curso?</summary><p>Escribe parte del nombre en el buscador o selecciona uno de los accesos rápidos.</p></details>
+<details><summary>¿Qué pasa al enviar el formulario?</summary><p>La página muestra el nombre, la descripción y el precio introducidos. Este formulario no guarda ni publica cursos.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footer-grid">
+<div><h2>Digital Academy</h2><p>Catálogo de formación tecnológica desarrollado por el Equipo 06 de 2.º DAW, curso 2026/27. Los cursos se sirven desde una API FastAPI y se muestran con JavaScript.</p></div>
+<nav aria-label="Secciones"><h3>Secciones</h3><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo de cursos</a><a href="#registro">Registrar un curso</a><a href="#preguntas">Preguntas frecuentes</a></nav>
+<div><h3>Áreas</h3><p class="footer-list">Programación · Diseño web · Ciberseguridad · Cloud Computing · Bases de datos</p></div>
+<div><h3>Proyecto</h3><p class="footer-list">HTML5, CSS, JavaScript, Python y FastAPI</p><a href="/cursos">Datos del catálogo (JSON)</a></div>
+</div><small class="copyright">Digital Academy · Equipo 06 · 2.º DAW · Curso 2026/27</small></div></footer>
+<script src="/script.js" defer></script>
+</body>
+</html>
+
