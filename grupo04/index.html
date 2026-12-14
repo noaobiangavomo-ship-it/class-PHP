@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Digital Academy</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Digital Academy</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Cursos</a>
+            <a href="#registro">Registrar</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <h2>Aprende tecnología paso a paso</h2>
+            <p>Descubre nuestro catálogo de cursos de informática y programación.</p>
+        </section>
+
+        <section id="catalogo" class="catalogo">
+            <h2>Catálogo de cursos</h2>
+
+            <label for="buscador">Buscar curso:</label>
+            <input id="buscador" type="search" placeholder="Ejemplo: Python">
+            <p id="resumen"></p>
+
+            <div id="cursos" class="grid-cursos"></div>
+        </section>
+
+        <section id="registro" class="registro">
+            <h2>Registrar un curso</h2>
+
+            <form id="formulario">
+                <label for="nombre">Nombre:</label>
+                <input id="nombre" name="nombre" type="text" required>
+
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" name="descripcion" rows="3" required></textarea>
+
+                <label for="precio">Precio (€):</label>
+                <input id="precio" name="precio" type="number" min="0" step="0.01" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p id="confirmacion"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Digital Academy - Equipo 06 - 2º DAW - 2026/27</p>
+    </footer>
+
+    <script src="/script.js" ></script>
+</body>
+</html>
